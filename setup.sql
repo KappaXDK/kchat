@@ -41,8 +41,8 @@ with check (
 
 -- Sostituisci con le email reali. Aggiungi altre righe quando serve.
 insert into public.allowed_users(email) values
-  ('tua-email@esempio.it'),
-  ('collega@esempio.it')
+  ('kadri.xhani@clfspa.it'),
+  ('admin.kx@clfspa.it')
 on conflict (email) do nothing;
 
 -- Abilita gli eventi realtime per la tabella, se non e' gia' presente.
