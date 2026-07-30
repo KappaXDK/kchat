@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0d1117">
+  <title>KChat Web</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <aside class="sidebar">
+      <div class="brand"><span class="logo">K</span><div><h1>KChat</h1><p>Private team chat</p></div></div>
+      <section id="authPanel" class="card">
+        <label for="email">Email autorizzata</label>
+        <input id="email" type="email" placeholder="nome@azienda.it" autocomplete="email">
+        <button id="loginBtn">Ricevi link di accesso</button>
+        <p class="hint">Riceverai un link via email. Nessuna password.</p>
+      </section>
+      <section id="userPanel" class="card hidden">
+        <div class="online"><span></span> Connesso</div>
+        <strong id="userEmail"></strong>
+        <button id="logoutBtn" class="secondary">Esci</button>
+      </section>
+      <div class="privacy">🔒 Accesso limitato agli indirizzi autorizzati</div>
+    </aside>
+
+    <section class="chat">
+      <header><div><h2>Team di K</h2><p id="status">Pronto</p></div><button id="hideBtn" class="ghost" title="Nasconde la pagina">Quick hide</button></header>
+      <div id="messages" class="messages"><div class="welcome"><b>Benvenuto in KChat</b><span>Accedi per visualizzare e inviare messaggi.</span></div></div>
+      <form id="composer" class="composer">
+        <input id="messageInput" maxlength="1000" placeholder="Scrivi un messaggio..." disabled autocomplete="off">
+        <button id="sendBtn" disabled>Invia</button>
+      </form>
+    </section>
+  </main>
+  <script src="config.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
